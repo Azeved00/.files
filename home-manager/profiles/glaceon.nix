@@ -29,6 +29,8 @@
         feh.enable = true;
         zathura.enable = true;
         drawio.enable = true;
+        librewolf.enable = true;
+
 
         nvim.enable = true;
         lf.enable = true;
@@ -79,11 +81,12 @@
         };
     };
 
-    services.syncthing = {
-        enable = true;
+    services = {
+        syncthing = { enable = true; };
     };
 
     home.packages = with pkgs; [ 
+        teams-for-linux
         signal-desktop
         fastfetch
         librewolf
@@ -91,5 +94,7 @@
         thunderbird
         prismlauncher
         zotero
+
+        hplip
     ];
 }
