@@ -11,10 +11,9 @@
     networking.hostName = "hail";
 
     dotfiles.nixos.xserver.enable = true;
-    dotfiles.nixos.xserver.layout = "pt";
+    dotfiles.nixos.xserver.layout = "us";
     dotfiles.nixos.tlp.enable = true;
     dotfiles.nixos.bluetooth.enable = true;
-
 
     services.xserver.xrandrHeads = [
         {

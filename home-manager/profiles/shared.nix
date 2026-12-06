@@ -1,8 +1,7 @@
 { pkgs, config, ...}:
 {
-    imports = [
-    ];
-
+    imports = [ ];
+ 
     home = {
         username = "azevedo";
         homeDirectory = "/home/azevedo";
@@ -29,6 +28,7 @@
     bright-bit.user.enable = true;
 
     nixpkgs.config.permittedInsecurePackages = [
-        "electron-24.8.6"
+        #"electron-24.8.6"
+        "firefox-esr-140-bin-unwrapped-140.17.0esr"
     ];
 }

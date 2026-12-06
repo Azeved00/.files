@@ -11,13 +11,13 @@ in
     config = lib.mkIf cfg.enable {
         programs.rofi =  {
             enable = true;
-            cycle = true;
-            location = "center";
-            plugins = [ pkgs.rofi-calc ];
-            extraConfig = {
-                modi = "window,run,drun,calc";
+            settings = {
+                cycle = true;
+                extraConfig = {
+                    modi = "window,run,drun,calc";
+                };
             };
-
+            plugins = [ pkgs.rofi-calc ];
         };
     };
 }
