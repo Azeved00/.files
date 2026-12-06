@@ -16,7 +16,6 @@
         };
 
       extraOptions = ''
-        !include ${config.sops.templates."nix-github.conf".path}
       '';
     };
 

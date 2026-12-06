@@ -51,13 +51,15 @@
             blizzard = mkSystem system ./nixos/profiles/blizzard {};
             #chilly = mkSystem system ./nixos/profiles/chilly {};
 	        glaceon = mkSystem system ./nixos/profiles/glaceon {};		
+	        aurora = mkSystem system ./nixos/profiles/aurora {};		
 	        hail = mkSystem system ./nixos/profiles/hail {};		
         };
 
     	homeConfigurations = {
             blizzard = mkHome system ./home-manager/profiles/blizzard.nix;
             frost = mkHome system ./home-manager/profiles/frost.nix;
-	        glaceon = mkHome system ./home-manager/profiles/glaceon.nix;
+		    glaceon = mkHome system ./home-manager/profiles/glaceon.nix;
+		    aurora = mkHome system ./home-manager/profiles/aurora.nix;
 	        co6 = mkHome system ./home-manager/profiles/co6.nix;
         };
 
