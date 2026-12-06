@@ -15,6 +15,7 @@
         openssh.authorizedKeys.keyFiles = [
             ./glaceon.pub
             ./blizzard.pub
+            ./aurora.pub
         ];
     };
 }
