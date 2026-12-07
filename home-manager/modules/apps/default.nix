@@ -6,7 +6,7 @@
         ./firefox.nix
         ./zathura.nix
         ./drawio.nix
-        ./librewolf.nix
+        ./librewolf
     ];
 
     home.packages = with pkgs; [ 
