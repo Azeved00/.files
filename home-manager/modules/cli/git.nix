@@ -35,7 +35,7 @@ in
                     editor = "nvim";
                     autocrlf = false;
                     untrackedcache = true;
-                    fsmonitor = true;
+                    fsmonitor = false;
                 };
                 init = {
                     defaultBranch = "main";

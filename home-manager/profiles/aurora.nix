@@ -29,6 +29,7 @@
         feh.enable = true;
         zathura.enable = true;
         drawio.enable = true;
+        librewolf.enable = true;
 
         nvim.enable = true;
         lf.enable = true;
@@ -49,7 +50,7 @@
         enable = true;
         settings = {
             sessions.dotfiles = {
-                path = "$HOME/Dev/config/dotfiles";
+                path = "$HOME/Development/config/dotfiles";
                 title = "Dot Files";
                 windows = [
                     {title = "edit";}
@@ -57,7 +58,7 @@
                 ];
             };
             sessions.homelab = {
-                path = "$HOME/Dev/config/homelab";
+                path = "$HOME/Development/config/homelab";
                 title = "HomeLab";
                 windows = [
                     {title = "edit";}
@@ -67,7 +68,7 @@
             };
 
             sessions.acrdt = {
-                path = "$HOME/Dev/FCUP/ACRDT";
+                path = "$HOME/Development/FCUP/ACRDT";
                 title = "ACRDT";
                 windows = [
                     {title = "1"; nix_shell = "dev";}
@@ -86,7 +87,6 @@
     home.packages = with pkgs; [ 
         signal-desktop
         fastfetch
-        librewolf
         discord
         thunderbird
         prismlauncher
