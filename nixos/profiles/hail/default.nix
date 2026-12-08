@@ -9,6 +9,7 @@
     ];
 
     networking.hostName = "hail";
+    environment.etc."nixos-config".source = self;
 
     dotfiles.nixos.xserver.enable = true;
     dotfiles.nixos.xserver.layout = "us";
